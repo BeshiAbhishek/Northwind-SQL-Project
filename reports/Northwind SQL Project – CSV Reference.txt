@@ -1,0 +1,28 @@
+					Northwind SQL Project – CSV Reference Table 
+
+S.No	Question									CSV File Name
+1	List all the customers from Germany						01_customers_germany.csv
+2	Display the first name, last name, and hire date of all employees		02_employees_details.csv
+3	Show all products that are out of stock						03_products_out_of_stock.csv
+4	List all suppliers located in the USA or UK					04_suppliers_usa_uk.csv
+5	Get all orders placed in the year 1997						05_orders_1997.csv
+6	Find all orders shipped between ‘1997-01-01’ and ‘1997-12-31’			06_orders_between_dates.csv
+7	Show the products whose price is between 10 and 20				07_products_price_10_20.csv
+8	Get all customers whose company name starts with ‘A’				08_customers_start_a.csv
+9	List employees whose title is either Sales Representative or Sales Manager	09_employees_sales_mgr.csv
+10	Find products supplied by SupplierIDs 1, 3, or 5				10_products_supplier_1_3_5.csv
+11	List all unique countries from the Customers table (DISTINCT)			11_unique_countries.csv
+12	Show all products sorted by unit price descending				12_products_price_desc.csv
+13	List all orders where ship region is NULL					13_orders_shipregion_null.csv
+14	Find the total number of customers in each country				14_total_customers_country.csv
+15	Show total sales (quantity × unit price) per product				15_sales_per_product.csv
+16	Display the average freight cost per shipping country				16_avg_freight_country.csv
+17	Get the number of orders handled by each employee				17_orders_per_employee.csv
+18	Find categories having more than 10 products					18_categories_gt_10_products.csv
+19	For each product, show price label using CASE (Low/Medium/High)			19_product_price_labels.csv
+20	Show orders with the order month name (DATE function)				20_orders_month_name.csv
+21	Show order ID, customer name, and employee name for each order			21_orders_customer_employee.csv
+22	Display product name, category name, and supplier name				22_products_category_supplier.csv
+23	Find top 10 most expensive products along with their supplier names		23_top10_expensive_products.csv
+24	List orders with customer country and shipper company name			24_orders_customer_shipper.csv
+25	Find each customer’s total number of orders (JOIN + GROUP BY)			25_customer_total_orders.csv
