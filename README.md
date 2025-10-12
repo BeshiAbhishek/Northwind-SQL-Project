@@ -1,4 +1,4 @@
-Northwind-SQL-Project
+# Northwind-SQL-Project
 
 📘 Project Overview
 
@@ -22,31 +22,31 @@ Database	PostgreSQL
 Interface	PgAdmin 4
 Version Control	Git & GitHub
 Visualization & Presentation	PgAdmin 4 Visuals, PowerPoint
-📂 Project Structure
-Northwind/
-│
-├── data/
-│   └── northwind.sql                 # SQL script to create all tables and data
-│
-├── diagrams/
-│   └── ER_Diagram.png                # Entity Relationship diagram of Northwind DB
-│
-├── presentation/
-│   └── Northwind_SQL_Project.pptx    # PowerPoint presentation with visuals & insights
-│
-├── queries/
-│   ├── Basic_Select_and_Filtering.sql
-│   ├── Where_Operators.sql
-│   ├── OrderBy_Distinct_Null.sql
-│   ├── Aggregates_GroupBy_Having.sql
-│   ├── Case_and_Date_Functions.sql
-│   └── Joins.sql
-│
-├── reports/
-│   ├── CSV_Files/                    # CSV outputs for queries
-│   └── Northwind_SQL_Project_CSV_Reference.txt
-│
-└── README.md
+        📂 Project Structure
+        Northwind/
+        │
+        ├── data/
+        │   └── northwind.sql                 # SQL script to create all tables and data
+        │
+        ├── diagrams/
+        │   └── ER_Diagram.png                # Entity Relationship diagram of Northwind DB
+        │
+        ├── presentation/
+        │   └── Northwind_SQL_Project.pptx    # PowerPoint presentation with visuals & insights
+        │
+        ├── queries/
+        │   ├── Basic_Select_and_Filtering.sql
+        │   ├── Where_Operators.sql
+        │   ├── OrderBy_Distinct_Null.sql
+        │   ├── Aggregates_GroupBy_Having.sql
+        │   ├── Case_and_Date_Functions.sql
+        │   └── Joins.sql
+        │
+        ├── reports/
+        │   ├── CSV_Files/                    # CSV outputs for queries
+        │   └── Northwind_SQL_Project_CSV_Reference.txt
+        │
+        └── README.md
 
 🔍 Key Analysis Categories
 
