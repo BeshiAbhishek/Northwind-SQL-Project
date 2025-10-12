@@ -2,11 +2,13 @@
 
 📘 Project Overview
 
-This project explores the Northwind dataset using PostgreSQL to analyze real-world business data and strengthen SQL and data analysis skills. The aim was to understand SQL fundamentals, query structuring, and database analysis while practicing professional project organization and GitHub usage.
+This project explores the Northwind dataset using PostgreSQL to analyze real-world business data and strengthen SQL and data analysis skills.
+The goal was to understand SQL fundamentals, query structuring, and database analysis while practicing professional project organization and GitHub usage.
 
 🎯 Purpose
 
-As an aspiring Data Analyst, I wanted to gain hands-on experience with SQL, Git, and GitHub by performing business-oriented data analysis. This project helped me understand how to:
+As an aspiring Data Analyst, I wanted to gain hands-on experience with SQL, Git, and GitHub by performing business-oriented data analysis.
+This project helped me understand how to:
 
 Work with relational databases
 
@@ -22,31 +24,10 @@ Database	PostgreSQL
 Interface	PgAdmin 4
 Version Control	Git & GitHub
 Visualization & Presentation	PgAdmin 4 Visuals, PowerPoint
-        📂 Project Structure
-        Northwind/
-        │
-        ├── data/
-        │   └── northwind.sql                 # SQL script to create all tables and data
-        │
-        ├── diagrams/
-        │   └── ER_Diagram.png                # Entity Relationship diagram of Northwind DB
-        │
-        ├── presentation/
-        │   └── Northwind_SQL_Project.pptx    # PowerPoint presentation with visuals & insights
-        │
-        ├── queries/
-        │   ├── Basic_Select_and_Filtering.sql
-        │   ├── Where_Operators.sql
-        │   ├── OrderBy_Distinct_Null.sql
-        │   ├── Aggregates_GroupBy_Having.sql
-        │   ├── Case_and_Date_Functions.sql
-        │   └── Joins.sql
-        │
-        ├── reports/
-        │   ├── CSV_Files/                    # CSV outputs for queries
-        │   └── Northwind_SQL_Project_CSV_Reference.txt
-        │
-        └── README.md
+📂 Project Structure
+
+You can view the detailed project structure in the image below:
+📸 Project_Structure.png (included in the main folder)
 
 🔍 Key Analysis Categories
 
@@ -54,7 +35,7 @@ Basic SELECT & Filtering – Extracting and filtering customer, employee, and pr
 
 WHERE & Operators – Using AND, OR, BETWEEN, IN, LIKE for conditional logic.
 
-Sorting & Null Handling – ORDER BY, DISTINCT, and dealing with missing data.
+Sorting & Null Handling – ORDER BY, DISTINCT, and handling missing data.
 
 Aggregation & Grouping – Using COUNT, SUM, AVG, GROUP BY, and HAVING for summaries.
 
@@ -70,7 +51,7 @@ The majority of customers are based in USA and Germany.
 
 Beverages and Condiments emerged as top product categories by total sales.
 
-Employee Order Counts revealed that certain sales reps handled over 100 orders annually.
+Employee Order Counts revealed that certain Sales Representatives handled over 100 orders annually.
 
 Freight charges and shipping patterns vary significantly by country and year.
 
