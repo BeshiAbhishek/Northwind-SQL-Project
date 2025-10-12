@@ -81,9 +81,8 @@ Explore larger datasets for deeper analytics.
 
 👨‍💻 Author
 
-Name: Beshi Abhishek
-Email: abhishekbeshi@gmail.com
-
+Name: Beshi Abhishek 
+Email: beshiabhishek@gmail.com
 Mobile: +91 7981031423
 LinkedIn: www.linkedin.com/in/abhishekbeshi
 
